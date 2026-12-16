@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,y=1,y=1,PASS,outputs/simulation-log.txt line starting S01
+T02,Missing or empty input,REJECTED: missing input_a,REJECTED: missing input_a,PASS,outputs/simulation-log.txt line starting S02
+T03,Constraint violation,REJECTED: input_a=2 is not 0 or 1,REJECTED: input_a=2 is not 0 or 1,PASS,outputs/simulation-log.txt line starting S03
